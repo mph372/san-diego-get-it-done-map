@@ -31,7 +31,7 @@
 
   const state = { cat: -1, measure: 'count', m0: 0, m1: 11, nb: -1 };
   let S, GEO, LABELS, map, OTHER, CITYM, BBOX = [], hasGlyphs = true;
-  let ptsCache = new Map(), playing = null, showAllCats = false, lastCalc = null, hovered = -1, popup = null;
+  let ptsCache = new Map(), playing = null, showAllCats = false, lastCalc = null, hovered = -1, popup = null, panelKey = '';
 
   const $ = (id) => document.getElementById(id);
   const fmt = (n) => n.toLocaleString('en-US');
@@ -427,7 +427,12 @@
       h += `<p class="note">Each dot on the map is one request. Colored dots are the six most common complaints citywide; rings are everything else. Requests at the same spot overlap, so click a dot for details.</p>`;
     }
     P.innerHTML = h;
+    const key = `${state.nb}|${state.cat}`; // a new view starts at the top; timeline changes keep the scroll
+    if (key !== panelKey) { P.scrollTop = 0; panelKey = key; }
+    updateFade();
   }
+  // fade the panel's bottom edge only while more content sits below
+  function updateFade() { const P = $('panel'); $('panel-wrap').classList.toggle('more-below', P.scrollHeight - P.scrollTop - P.clientHeight > 6); }
 
   // ---------- controls ----------
   function paintControls() {
@@ -465,6 +470,8 @@
       render(); syncHash();
     });
     $('csv').addEventListener('click', downloadCsv);
+    $('panel').addEventListener('scroll', updateFade, { passive: true });
+    window.addEventListener('resize', updateFade);
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closePopup(); hideTip(); } });
   }
   function downloadCsv() {

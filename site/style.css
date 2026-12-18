@@ -48,10 +48,20 @@ select { min-width: 260px; appearance: none; -webkit-appearance: none; padding-r
 .month:hover .bar { filter: brightness(0.92); }
 .hint { margin: 6px 0 0; font-size: 13px; color: var(--mute); }
 
-.layout { max-width: 1400px; margin: 0 auto; padding: 8px 32px 24px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
-.map-wrap { position: relative; flex: 999 1 560px; min-width: 0; height: min(78vh, 860px); min-height: 480px; border-radius: 8px; overflow: hidden; background: var(--bg); }
+/* Map and panel stack on narrow screens; side by side they share one height and the panel scrolls. */
+.layout { max-width: 1400px; margin: 0 auto; padding: 8px 32px 24px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.map-wrap { position: relative; min-width: 0; height: min(78vh, 860px); min-height: 480px; border-radius: 8px; overflow: hidden; background: var(--bg); }
 #map { position: absolute; inset: 0; }
-.panel { flex: 1 1 340px; max-width: 100%; min-width: 0; background: var(--card); border-radius: 8px; padding: 22px 22px 18px; }
+.panel-wrap { position: relative; min-width: 0; }
+.panel { background: var(--card); border-radius: 8px; padding: 22px 22px 18px; }
+.panel-fade { display: none; }
+@media (min-width: 1000px) {
+  .layout { grid-template-columns: minmax(0, 1fr) 360px; }
+  .panel-wrap { height: min(78vh, 860px); min-height: 480px; }
+  .panel { height: 100%; overflow-y: auto; }
+  .panel-fade { display: block; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; border-radius: 0 0 8px 8px; background: linear-gradient(rgba(244, 248, 249, 0), var(--card) 80%); pointer-events: none; opacity: 0; transition: opacity 0.2s; }
+  .panel-wrap.more-below .panel-fade { opacity: 1; }
+}
 .back { position: absolute; top: 12px; left: 12px; z-index: 2; height: 40px; padding: 0 14px; border: 0; border-radius: 20px; background: var(--ink); color: #fff; font-size: 16px; font-weight: 600; box-shadow: 0 2px 8px rgba(22, 40, 58, 0.25); }
 
 .tip { position: absolute; z-index: 3; pointer-events: none; width: 260px; padding: 12px 14px; background: #fff; border-radius: 6px; box-shadow: 0 4px 18px rgba(22, 40, 58, 0.22); font-size: 15px; line-height: 1.35; }
