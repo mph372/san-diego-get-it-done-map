@@ -4,7 +4,7 @@
 
 Created by Mason Herron. Questions or issues? Email [mpherron@gmail.com](mailto:mpherron@gmail.com).
 
-An interactive map of 393,631 requests filed with the City of San Diego's Get It Done app from Jan 1 to Dec 9, 2026, placed in 125 neighborhoods.
+An interactive map of 402,613 requests filed with the City of San Diego's Get It Done app from Jan 1 to Dec 17, 2026, placed in 125 neighborhoods.
 
 On the site you can:
 
@@ -20,7 +20,7 @@ On the site you can:
 
 - `site/` is the website: plain HTML, CSS and JavaScript with no build step. It runs on MapLibre GL and OpenFreeMap tiles. [site/README.md](site/README.md) covers running it locally and rebuilding the data.
 - `data-prep/build_data.py` turns the City's CSVs into the files in `site/data/`.
-- `posters/` holds the static maps the site's look comes from:
+- `posters/` holds the static maps the site's look comes from, a snapshot with data through Dec 9:
   - the top complaint in every neighborhood
   - encampment reports by neighborhood
   - a CSV of the numbers behind each map
