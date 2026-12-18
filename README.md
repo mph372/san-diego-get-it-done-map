@@ -2,6 +2,8 @@
 
 **Live site: https://mph372.github.io/san-diego-get-it-done-map/**
 
+Created by Mason Herron. Questions or issues? Email [mpherron@gmail.com](mailto:mpherron@gmail.com).
+
 An interactive map of 393,631 requests filed with the City of San Diego's Get It Done app from Jan 1 to Dec 9, 2026, placed in 125 neighborhoods.
 
 On the site you can:
