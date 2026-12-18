@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What San Diego reports — Get It Done, 2026</title>
+<meta name="description" content="Explore 2026 Get It Done requests in every San Diego neighborhood: what people report, where, and when.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow+Semi+Condensed:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Get It Done · San Diego · 2026</p>
+  <h1>What San Diego reports, neighborhood by neighborhood</h1>
+  <p class="dek" id="dek">Every request filed with the City’s Get It Done app this year, mapped to 125 neighborhoods.</p>
+</header>
+
+<section class="controls" aria-label="Filters">
+  <div class="control-row">
+    <label class="field">
+      <span>Complaint</span>
+      <select id="cat"></select>
+    </label>
+    <div class="field" role="group" aria-labelledby="measure-label">
+      <span id="measure-label">Show</span>
+      <div class="seg" id="measure">
+        <button type="button" data-v="count" aria-pressed="true">Number of reports</button>
+        <button type="button" data-v="share" aria-pressed="false">Share of all requests</button>
+      </div>
+    </div>
+    <label class="field grow">
+      <span>Find a neighborhood</span>
+      <input id="search" list="nb-list" placeholder="Start typing, e.g. North Park" autocomplete="off">
+      <datalist id="nb-list"></datalist>
+    </label>
+  </div>
+  <div class="timeline" aria-label="Months">
+    <div class="timeline-head">
+      <span class="timeline-label" id="range-label">All of 2026</span>
+      <div class="timeline-actions">
+        <button type="button" class="chip" id="play" aria-pressed="false"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path id="play-icon" d="M2 1l9 5-9 5z" fill="currentColor"/></svg><span id="play-text">Play by month</span></button>
+        <button type="button" class="chip" id="all-year">All year</button>
+      </div>
+    </div>
+    <div class="months" id="months"></div>
+    <p class="hint">Click a month, or drag across months to pick a range.</p>
+  </div>
+</section>
+
+<main class="layout">
+  <div class="map-wrap">
+    <div id="map" role="region" aria-label="Map of San Diego neighborhoods"></div>
+    <div class="tip" id="tip" hidden></div>
+    <button type="button" class="back" id="back" hidden>← All neighborhoods</button>
+  </div>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+</main>
+
+<footer class="foot">
+  <p>Source: City of San Diego Get It Done requests (open and closed), Jan 1–<span id="through">Dec 9</span>, 2026, placed in neighborhoods by their coordinates. Neighborhood boundaries: City of San Diego. A few hundred requests without a location are left out. Counts are requests, not unique problems: people often report the same thing more than once.</p>
+  <p><button type="button" class="linkish" id="csv">Download this view as a spreadsheet (CSV)</button></p>
+</footer>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

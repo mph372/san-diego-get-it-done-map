@@ -1,0 +1,126 @@
+neighborhood,total_requests,top_request,top_count,second_request,second_count,third_request,third_count
+Adams North,1826,Parked over 72 hours,397,Missed trash pickup,273,Illegal parking,265
+Allied Gardens,2299,Missed trash pickup,507,Parked over 72 hours,291,Potholes,238
+Alta Vista,323,Parked over 72 hours,114,Illegal dumping,53,Missed trash pickup,50
+Azalea/Hollywood Park,1274,Illegal dumping,409,Parked over 72 hours,228,Missed trash pickup,147
+Balboa Park,3407,Park issues,1311,Encampments,784,Graffiti,270
+Barrio Logan,4375,Illegal dumping,1538,Encampments,758,Graffiti,431
+Bay Ho,5170,Illegal parking,1354,Illegal dumping,922,Parked over 72 hours,763
+Bay Park,5137,Parked over 72 hours,1137,Missed trash pickup,715,Illegal dumping,408
+Bay Terraces,4345,Parked over 72 hours,834,Illegal dumping,608,Missed trash pickup,565
+Birdland,818,Parked over 72 hours,218,Illegal parking,108,Missed trash pickup,107
+Black Mountain Ranch,594,Parked over 72 hours,155,Illegal parking,61,Street lights,57
+Border,39,Graffiti,9,Traffic signal timing,5,Encampments,4
+Broadway Heights,112,Missed trash pickup,31,Parked over 72 hours,31,Illegal dumping,15
+Burlingame,356,Missed trash pickup,72,Illegal parking,63,Parked over 72 hours,41
+Carmel Mountain,1161,Potholes,142,Missed trash pickup,137,Parked over 72 hours,104
+Carmel Valley,3889,Missed trash pickup,798,Park issues,552,Parked over 72 hours,380
+Castle,5373,Illegal dumping,2800,Illegal parking,517,Graffiti,460
+Cherokee Point,2039,Illegal dumping,619,Encampments,271,Illegal parking,211
+Chollas Creek,2129,Illegal dumping,823,Encampments,312,Parked over 72 hours,252
+Chollas View,1840,Illegal dumping,827,Parked over 72 hours,204,Graffiti,197
+Clairemont Mesa East,5921,Parked over 72 hours,1004,Missed trash pickup,760,Illegal parking,520
+Clairemont Mesa West,1947,Parked over 72 hours,361,Missed trash pickup,276,Potholes,163
+Colina del Sol,4084,Illegal dumping,1964,Parked over 72 hours,558,Graffiti,363
+College East,2358,Waste code violations,322,Illegal dumping,316,Parked over 72 hours,307
+College West,2866,Illegal parking,686,Waste code violations,438,Missed trash pickup,335
+Core-Columbia,8445,Encampments,3756,Illegal dumping,1157,Graffiti,665
+Corridor,3064,Illegal dumping,972,Illegal parking,433,Graffiti,378
+Cortez,3748,Encampments,2096,Graffiti,417,Street lights,149
+Del Cerro,1364,Missed trash pickup,299,Parked over 72 hours,142,Potholes,119
+Del Mar Heights,839,Missed trash pickup,206,Parked over 72 hours,125,Potholes,49
+East Village,14020,Encampments,8418,Illegal dumping,1053,Graffiti,914
+Egger Highlands,2403,Parked over 72 hours,381,Graffiti,326,Illegal dumping,318
+El Cerrito,1849,Parked over 72 hours,370,Encampments,267,Graffiti,227
+Emerald Hills,1375,Illegal dumping,397,Parked over 72 hours,289,Missed trash pickup,124
+Encanto,3904,Illegal dumping,1848,Missed trash pickup,418,Graffiti,315
+Fairmont Park,759,Parked over 72 hours,194,Illegal dumping,137,Encampments,68
+Fairmont Village,4059,Illegal dumping,1709,Graffiti,835,Parked over 72 hours,465
+Fox Canyon,844,Illegal dumping,321,Parked over 72 hours,101,Graffiti,95
+Gaslamp,1693,Encampments,559,Graffiti,162,Illegal parking,105
+Golden Hill,4850,Graffiti,881,Parked over 72 hours,752,Illegal dumping,662
+Grant Hill,3096,Illegal parking,880,Illegal dumping,587,Graffiti,387
+Grantville,2945,Encampments,762,Parked over 72 hours,382,Illegal dumping,288
+Harborview,814,Graffiti,158,Illegal parking,129,Encampments,91
+Hillcrest,8615,Parked over 72 hours,1264,Encampments,1136,Graffiti,1059
+Horton Plaza,370,Encampments,87,Graffiti,41,Street lights,39
+Islenair,216,Parked over 72 hours,89,Illegal dumping,28,Illegal parking,25
+Jamacha Lomita,2547,Illegal dumping,565,Parked over 72 hours,435,Missed trash pickup,319
+Kearny Mesa,4368,Parked over 72 hours,589,Encampments,562,Potholes,562
+Kensington,2970,Encampments,498,Illegal dumping,333,Parked over 72 hours,331
+La Jolla,10062,Missed trash pickup,1557,Parked over 72 hours,1256,Illegal parking,817
+La Playa,677,Missed trash pickup,159,Parked over 72 hours,99,Dead animals,43
+Lake Murray,2825,Missed trash pickup,570,Parked over 72 hours,451,Potholes,254
+Lincoln Park,2375,Illegal dumping,548,Graffiti,537,Parked over 72 hours,335
+Linda Vista,5762,Illegal dumping,1481,Parked over 72 hours,992,Missed trash pickup,481
+Little Italy,1273,Encampments,296,Illegal parking,161,Graffiti,100
+Logan Heights,9182,Illegal dumping,3440,Parked over 72 hours,1233,Encampments,872
+Loma Portal,1303,Missed trash pickup,335,Parked over 72 hours,296,Street lights,101
+Marina,2543,Encampments,691,Graffiti,356,Street lights,200
+Midtown,2547,Graffiti,464,Parked over 72 hours,434,Encampments,248
+Midway District,5324,Oversized vehicles,989,Encampments,930,Parked over 72 hours,758
+Mira Mesa,7659,Parked over 72 hours,1268,Missed trash pickup,1241,Potholes,879
+Miramar,1429,Potholes,209,Traffic signal timing,175,Parked over 72 hours,161
+Miramar Ranch North,1191,Missed trash pickup,184,Parked over 72 hours,182,Street lights,107
+Mission Bay,2846,Encampments,1029,Park issues,637,Parked over 72 hours,152
+Mission Beach,4064,Encampments,805,Park issues,725,Illegal parking,399
+Mission Hills,2913,Graffiti,567,Parked over 72 hours,473,Encampments,321
+Mission Valley East,3304,Encampments,667,Parked over 72 hours,433,Graffiti,382
+Mission Valley West,1089,Encampments,259,Potholes,132,Graffiti,122
+Morena,1669,Parked over 72 hours,254,Encampments,199,Illegal dumping,188
+Mountain View,6648,Illegal dumping,2270,Parked over 72 hours,1179,Graffiti,816
+Mt. Hope,2984,Illegal dumping,845,Graffiti,713,Parked over 72 hours,341
+Nestor,1824,Parked over 72 hours,525,Missed trash pickup,191,Graffiti,183
+Normal Heights,4539,Parked over 72 hours,787,Illegal parking,668,Illegal dumping,588
+North City,614,Parked over 72 hours,141,Potholes,61,Missed trash pickup,55
+North Clairemont,5431,Illegal dumping,1112,Parked over 72 hours,829,Illegal parking,808
+North Park,15959,Illegal parking,2544,Illegal dumping,2137,Parked over 72 hours,1961
+O'Farrell,1257,Missed trash pickup,238,Parked over 72 hours,222,Illegal dumping,220
+Oak Park,4497,Illegal dumping,1011,Graffiti,935,Parked over 72 hours,435
+Ocean Beach,12581,Illegal parking,4198,Illegal dumping,2089,Encampments,1782
+Ocean Crest,2026,Parked over 72 hours,674,Missed trash pickup,228,Illegal parking,194
+Old Town,1275,Encampments,341,Graffiti,207,Park issues,102
+Otay Mesa,1822,Parked over 72 hours,472,Illegal dumping,406,Illegal parking,212
+Otay Mesa West,4501,Parked over 72 hours,1369,Missed trash pickup,487,Graffiti,302
+Pacific Beach,19076,Illegal dumping,3647,Parked over 72 hours,2588,Illegal parking,2271
+Palm City,1405,Park issues,329,Illegal dumping,211,Parked over 72 hours,196
+Paradise Hills,3270,Missed trash pickup,640,Parked over 72 hours,610,Illegal dumping,517
+Park West,5726,Illegal parking,1622,Graffiti,763,Encampments,688
+Petco Park,492,Encampments,248,Graffiti,74,Street lights,40
+Point Loma Heights,5508,Parked over 72 hours,1078,Illegal dumping,874,Missed trash pickup,844
+Qualcomm,165,Graffiti,23,Encampments,22,Illegal dumping,11
+Rancho Bernardo,4315,Missed trash pickup,844,Potholes,763,Parked over 72 hours,482
+Rancho Encantada,411,Missed trash pickup,85,Street lights,55,Parked over 72 hours,47
+Rancho Peñasquitos,4537,Missed trash pickup,1035,Parked over 72 hours,714,Potholes,296
+Redwood Village,1615,Illegal dumping,640,Parked over 72 hours,207,Encampments,168
+Ridgeview/Webster,1840,Illegal dumping,438,Parked over 72 hours,284,Graffiti,273
+Rolando,3064,Parked over 72 hours,542,Missed trash pickup,430,Encampments,425
+Rolando Park,1381,Parked over 72 hours,263,Illegal dumping,173,Encampments,171
+Roseville/Fleet Ridge,2000,Missed trash pickup,622,Parked over 72 hours,387,Potholes,120
+Sabre Springs,907,Parked over 72 hours,158,Missed trash pickup,90,Traffic signals,88
+San Carlos,1904,Missed trash pickup,444,Parked over 72 hours,325,Park issues,163
+San Pasqual,85,Illegal dumping,29,Street signs and striping,13,Potholes,11
+San Ysidro,4398,Parked over 72 hours,1216,Illegal parking,780,Illegal dumping,602
+Scripps Ranch,2258,Parked over 72 hours,318,Missed trash pickup,256,Street lights,167
+Serra Mesa,4305,Parked over 72 hours,781,Missed trash pickup,473,Illegal dumping,411
+Shelltown,1631,Illegal dumping,503,Parked over 72 hours,266,Missed trash pickup,213
+Sherman Heights,3080,Encampments,709,Illegal dumping,668,Parked over 72 hours,625
+Skyline,1798,Illegal dumping,370,Parked over 72 hours,240,Missed trash pickup,233
+Sorrento Valley,2018,Potholes,296,Parked over 72 hours,260,Encampments,174
+South Park,2021,Parked over 72 hours,343,Missed trash pickup,341,Graffiti,277
+Southcrest,2975,Illegal dumping,1075,Parked over 72 hours,434,Graffiti,322
+Stockton,1823,Illegal dumping,618,Parked over 72 hours,302,Graffiti,130
+Sunset Cliffs,1162,Missed trash pickup,292,Parked over 72 hours,158,Illegal dumping,127
+Swan Canyon,1760,Illegal dumping,786,Parked over 72 hours,257,Missed trash pickup,128
+Talmadge,3184,Illegal dumping,778,Parked over 72 hours,736,Illegal parking,322
+Teralta East,4064,Illegal dumping,1791,Encampments,514,Graffiti,500
+Teralta West,2659,Illegal dumping,946,Graffiti,531,Encampments,347
+Tierrasanta,2420,Parked over 72 hours,456,Missed trash pickup,423,Park issues,285
+Tijuana River Valley,144,Illegal dumping,27,Overgrown vegetation,15,Street signs and striping,13
+Torrey Highlands,534,Parked over 72 hours,110,Missed trash pickup,70,Park issues,46
+Torrey Pines,650,Encampments,109,Potholes,89,Traffic signals,44
+Torrey Preserve,430,Potholes,134,Encampments,54,Storm drains,40
+University City,4441,Illegal parking,525,Parked over 72 hours,516,Missed trash pickup,464
+University Heights,5527,Illegal parking,1037,Illegal dumping,669,Parked over 72 hours,601
+Valencia Park,3247,Illegal dumping,1237,Parked over 72 hours,537,Missed trash pickup,285
+Wooded Area,567,Missed trash pickup,194,Potholes,57,Parked over 72 hours,42

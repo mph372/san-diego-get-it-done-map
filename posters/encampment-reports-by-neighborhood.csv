@@ -1,0 +1,126 @@
+rank,neighborhood,encampment_reports,excluding_duplicates,all_requests,share_of_requests
+1,East Village,8418,4439,14020,0.600
+2,Core-Columbia,3756,2264,8445,0.445
+3,Cortez,2096,1227,3748,0.559
+4,Pacific Beach,1943,1556,19076,0.102
+5,Ocean Beach,1782,1306,12581,0.142
+6,North Park,1540,1014,15959,0.096
+7,Hillcrest,1136,876,8615,0.132
+8,Mission Bay,1029,748,2846,0.362
+9,Midway District,930,636,5324,0.175
+10,Logan Heights,872,580,9182,0.095
+11,Mission Beach,805,628,4064,0.198
+12,La Jolla,804,593,10062,0.080
+13,Balboa Park,784,589,3407,0.230
+14,Grantville,762,574,2945,0.259
+15,Barrio Logan,758,525,4375,0.173
+16,Sherman Heights,709,428,3080,0.230
+17,Marina,691,599,2543,0.272
+18,Park West,688,435,5726,0.120
+19,Mission Valley East,667,543,3304,0.202
+20,Kearny Mesa,562,470,4368,0.129
+21,Gaslamp,559,473,1693,0.330
+22,Teralta East,514,293,4064,0.126
+23,Kensington,498,370,2970,0.168
+24,Golden Hill,480,311,4850,0.099
+25,Point Loma Heights,445,338,5508,0.081
+26,University Heights,445,352,5527,0.081
+27,Rolando,425,310,3064,0.139
+28,Clairemont Mesa East,407,335,5921,0.069
+29,Bay Park,400,338,5137,0.078
+30,Teralta West,347,196,2659,0.131
+31,Old Town,341,283,1275,0.267
+32,Grant Hill,336,203,3096,0.109
+33,Serra Mesa,336,280,4305,0.078
+34,Mission Hills,321,205,2913,0.110
+35,Linda Vista,319,236,5762,0.055
+36,Chollas Creek,312,169,2129,0.147
+37,Little Italy,296,211,1273,0.233
+38,San Ysidro,295,231,4398,0.067
+39,North Clairemont,292,217,5431,0.054
+40,Cherokee Point,271,185,2039,0.133
+41,Oak Park,269,202,4497,0.060
+42,Otay Mesa West,269,233,4501,0.060
+43,El Cerrito,267,161,1849,0.144
+44,Mission Valley West,259,218,1089,0.238
+45,Mira Mesa,257,214,7659,0.034
+46,Colina del Sol,255,189,4084,0.062
+47,Midtown,248,169,2547,0.097
+48,Petco Park,248,172,492,0.504
+49,Egger Highlands,211,164,2403,0.088
+50,Talmadge,209,128,3184,0.066
+51,Fairmont Village,203,142,4059,0.050
+52,Morena,199,162,1669,0.119
+53,Corridor,187,139,3064,0.061
+54,Otay Mesa,182,141,1822,0.100
+55,Mountain View,178,141,6648,0.027
+56,Normal Heights,178,153,4539,0.039
+57,Sorrento Valley,174,154,2018,0.086
+58,Rolando Park,171,106,1381,0.124
+59,Southcrest,171,130,2975,0.057
+60,Redwood Village,168,109,1615,0.104
+61,Rancho Bernardo,154,113,4315,0.036
+62,Bay Ho,149,114,5170,0.029
+63,University City,147,138,4441,0.033
+64,Miramar,140,127,1429,0.098
+65,Castle,136,101,5373,0.025
+66,Bay Terraces,134,103,4345,0.031
+67,Allied Gardens,129,101,2299,0.056
+68,Palm City,114,104,1405,0.081
+69,Torrey Pines,109,92,650,0.168
+70,Mt. Hope,106,88,2984,0.036
+71,College West,105,74,2866,0.037
+72,Shelltown,104,52,1631,0.064
+73,Chollas View,103,65,1840,0.056
+74,Ridgeview/Webster,102,74,1840,0.055
+75,Lake Murray,98,82,2825,0.035
+76,Clairemont Mesa West,96,81,1947,0.049
+77,Harborview,91,74,814,0.112
+78,Horton Plaza,87,80,370,0.235
+79,College East,78,55,2358,0.033
+80,Ocean Crest,72,63,2026,0.036
+81,Carmel Mountain,70,52,1161,0.060
+82,Sunset Cliffs,70,65,1162,0.060
+83,Fairmont Park,68,53,759,0.090
+84,Del Cerro,67,58,1364,0.049
+85,Swan Canyon,67,45,1760,0.038
+86,Scripps Ranch,65,47,2258,0.029
+87,Stockton,65,50,1823,0.036
+88,Nestor,63,55,1824,0.035
+89,Adams North,62,52,1826,0.034
+90,Paradise Hills,60,51,3270,0.018
+91,Roseville/Fleet Ridge,60,55,2000,0.030
+92,Jamacha Lomita,59,37,2547,0.023
+93,Lincoln Park,59,53,2375,0.025
+94,Valencia Park,55,48,3247,0.017
+95,Tierrasanta,54,49,2420,0.022
+96,Torrey Preserve,54,46,430,0.126
+97,Loma Portal,52,46,1303,0.040
+98,Rancho Peñasquitos,51,35,4537,0.011
+99,South Park,49,45,2021,0.024
+100,Sabre Springs,48,38,907,0.053
+101,Azalea/Hollywood Park,40,32,1274,0.031
+102,Emerald Hills,38,35,1375,0.028
+103,Carmel Valley,35,30,3889,0.009
+104,North City,34,32,614,0.055
+105,Encanto,33,27,3904,0.008
+106,San Carlos,33,30,1904,0.017
+107,Skyline,27,25,1798,0.015
+108,Fox Canyon,26,19,844,0.031
+109,Black Mountain Ranch,25,15,594,0.042
+110,Qualcomm,22,16,165,0.133
+111,O'Farrell,19,15,1257,0.015
+112,Birdland,17,16,818,0.021
+113,La Playa,12,9,677,0.018
+114,Del Mar Heights,9,9,839,0.011
+115,Miramar Ranch North,9,9,1191,0.008
+116,Alta Vista,8,7,323,0.025
+117,Tijuana River Valley,8,7,144,0.056
+118,Torrey Highlands,8,7,534,0.015
+119,Burlingame,7,7,356,0.020
+120,Border,4,4,39,0.103
+121,Rancho Encantada,4,4,411,0.010
+122,Islenair,2,2,216,0.009
+123,San Pasqual,1,1,85,0.012
+124,Wooded Area,1,1,567,0.002
+125,Broadway Heights,0,0,112,0.000
