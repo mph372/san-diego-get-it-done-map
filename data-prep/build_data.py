@@ -5,12 +5,13 @@ Usage:
 
 OPEN_CSV        get_it_done_requests_open_datasd.csv
 CLOSED_2026_CSV get_it_done_requests_closed_2026_datasd.csv
-NEIGHBORHOODS   the City's Neighborhoods feature service as GeoJSON (WGS84)
+NEIGHBORHOODS   the City's Neighborhoods feature service as GeoJSON (WGS84), plain or .gz;
+                a copy is in data-prep/neighborhoods.geojson.gz
 OUT_DIR         site/data
 
 Needs pandas and shapely (2.1+).
 """
-import sys, json, re, os
+import sys, json, re, os, gzip, hashlib
 import pandas as pd, numpy as np, shapely
 from shapely.geometry import shape, mapping
 from shapely.ops import unary_union, polylabel
@@ -48,7 +49,7 @@ d = d[d.lat.notna() & d.lng.notna()]
 d['cat'] = d.service_name.map(CATS).fillna('Other')
 
 # neighborhoods: dissolve duplicate names, assign each request by point-in-polygon
-g = json.load(open(gj)); by = {}
+g = json.load(gzip.open(gj) if gj.endswith('.gz') else open(gj)); by = {}
 for f in g['features']:
     by.setdefault(f['properties']['NAME'].strip(), []).append(make_valid(shape(f['geometry'])))
 names = sorted(by); geoms = [unary_union(by[n]) for n in names]
@@ -89,8 +90,10 @@ def tidy(t):
 d['detail'] = d.service_name_detail.map(tidy)
 details = [''] + sorted(set(d.detail) - {''}); di = {k: i for i, k in enumerate(details)}
 last = d.dt.max()
+# the dots refer to categories and details by position, so both files carry a signature of those lists
+sig = hashlib.sha256(json.dumps([cats, details]).encode()).hexdigest()[:10]
 json.dump({
-    'year': YEAR, 'through': last.strftime('%Y-%m-%d'), 'categories': cats, 'details': details,
+    'sig': sig, 'year': YEAR, 'through': last.strftime('%Y-%m-%d'), 'categories': cats, 'details': details,
     'status': ['Closed', 'In process', 'New', 'Referred'],
     'neighborhoods': [{'name': nice(n), 'slug': slug(n)} for n in names],
     'counts': counts.tolist(), 'mapped': int(len(d)),
@@ -101,6 +104,7 @@ X0, Y0 = -117.3, 32.5
 for i, n in enumerate(names):
     p = d[d.nb == i].sort_values('dt')
     json.dump({
+        'sig': sig,
         'x': ((p.lng - X0) * 1e5).round().astype(int).tolist(), 'y': ((p.lat - Y0) * 1e5).round().astype(int).tolist(),
         'c': p.cat.map(ci).tolist(), 't': p.dt.dt.day_of_year.tolist(), 's': p.status.map(STATUS).fillna(1).astype(int).tolist(),
         'k': p.detail.map(di).tolist(),

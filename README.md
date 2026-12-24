@@ -4,7 +4,7 @@
 
 Created by Mason Herron. Questions or issues? Email [mpherron@gmail.com](mailto:mpherron@gmail.com).
 
-An interactive map of 402,613 requests filed with the City of San Diego's Get It Done app from Jan 1 to Dec 17, 2026, placed in 125 neighborhoods.
+An interactive map of the 400,000+ requests filed with the City of San Diego's Get It Done app in 2026, placed in 125 neighborhoods. The data updates every day.
 
 On the site you can:
 
@@ -19,16 +19,18 @@ On the site you can:
 ## What's here
 
 - `site/` is the website: plain HTML, CSS and JavaScript with no build step. It runs on MapLibre GL and OpenFreeMap tiles. [site/README.md](site/README.md) covers running it locally and rebuilding the data.
-- `data-prep/build_data.py` turns the City's CSVs into the files in `site/data/`.
+- `data-prep/build_data.py` turns the City's CSVs into the files in `site/data/`, and `data-prep/check_data.py` stops an import that looks incomplete.
 - `posters/` holds the static maps the site's look comes from, a snapshot with data through Dec 9:
   - the top complaint in every neighborhood
   - encampment reports by neighborhood
   - a CSV of the numbers behind each map
-- `.github/workflows/pages.yml` publishes `site/` to GitHub Pages on every push to `main`.
+- `.github/workflows/pages.yml` downloads the City's latest files, rebuilds the data and publishes `site/` to GitHub Pages. It runs every morning and on every push to `main`. To run it by hand, use **Run workflow** on the Actions tab. If a download or check fails, the live site stays as it was.
 
 ## Data
 
 The requests come from the [City of San Diego Open Data Portal](https://data.sandiego.gov/datasets/get-it-done-reports/). The site uses both the open-requests file and the 2026 closed-requests file, because the open file alone leaves out everything that's been resolved.
+
+The daily data goes straight to the live site. The copy in `site/data/` is a snapshot, refreshed about once a month.
 
 Neighborhood boundaries come from the City's Neighborhoods layer on ArcGIS. Each request is placed by its latitude and longitude, not by the CSV's community-plan field. The CSV uses 57 planning areas, while the map uses 125 neighborhoods.
 

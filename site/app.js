@@ -206,8 +206,14 @@
   }
   async function loadPoints(i) {
     if (ptsCache.has(i)) return ptsCache.get(i);
-    const r = await fetch(`data/points/${S.neighborhoods[i].slug}.json`);
+    const r = await fetch(`data/points/${S.neighborhoods[i].slug}.json`, { cache: 'no-cache' });
     const p = await r.json();
+    // the data is rebuilt daily: if this page was opened before the latest rebuild, its lists may not match the dots
+    if (p.sig !== S.sig) {
+      const key = 'reloaded-for';
+      if (sessionStorage.getItem(key) !== p.sig) { sessionStorage.setItem(key, p.sig); location.reload(); }
+      throw new Error('The data was updated. Reload the page.');
+    }
     const dotIdx = new Set(DOT.map((n) => S.categories.indexOf(n)));
     const features = p.x.map((x, j) => ({
       type: 'Feature',
@@ -514,7 +520,7 @@
   // ---------- start ----------
   async function init() {
     const [s, geo, labels, style] = await Promise.all([
-      fetch('data/summary.json').then((r) => r.json()), fetch('data/neighborhoods.geojson').then((r) => r.json()),
+      fetch('data/summary.json', { cache: 'no-cache' }).then((r) => r.json()), fetch('data/neighborhoods.geojson').then((r) => r.json()),
       fetch('data/labels.geojson').then((r) => r.json()), loadStyle(),
     ]);
     S = s; GEO = geo; LABELS = labels;

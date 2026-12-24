@@ -32,13 +32,15 @@ The address bar keeps the current view, so any view can be shared. For example:
 
 ## Rebuild the data
 
+The live site does this by itself every day (see `../.github/workflows/pages.yml`). To do it by hand:
+
 `../data-prep/build_data.py` makes everything in `data/`. It takes four arguments: the City's open-requests CSV, the closed-requests CSV for the year, the neighborhoods GeoJSON, and the output folder. It needs pandas and shapely 2.1+.
 
 ```bash
-python data-prep/build_data.py get_it_done_requests_open_datasd.csv get_it_done_requests_closed_2026_datasd.csv neighborhoods.geojson site/data
+python data-prep/build_data.py get_it_done_requests_open_datasd.csv get_it_done_requests_closed_2026_datasd.csv data-prep/neighborhoods.geojson.gz site/data
 ```
 
-To get the neighborhoods GeoJSON, query the City's Neighborhoods FeatureServer layer with `outSR=4326&f=geojson`.
+The neighborhood boundaries are saved in `data-prep/neighborhoods.geojson.gz`. To get a fresh copy, query the City's Neighborhoods FeatureServer layer with `outSR=4326&f=geojson`.
 
 Requests are placed in neighborhoods by their latitude and longitude, not by the CSV's community-plan field. The CSV uses 57 planning areas, while the map uses 125 neighborhoods.
 
